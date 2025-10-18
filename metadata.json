@@ -1,0 +1,5 @@
+{
+  "name": "Mini Receipt Generator",
+  "description": "A web application to generate, save, and download mini-receipts for sales, with user authentication and data storage powered by Firebase.",
+  "requestFramePermissions": []
+}
